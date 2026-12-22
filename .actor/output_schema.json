@@ -1,0 +1,19 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "EU Grants & Horizon Europe Funding Monitor Output",
+  "description": "Normalized EU open/forthcoming grant calls and funded Horizon Europe R&D projects plus run summary metrics.",
+  "properties": {
+    "dataset": {
+      "type": "string",
+      "title": "EU Grants & Projects Dataset",
+      "description": "Dataset containing normalized EC SEDIA grant calls and CORDIS Horizon Europe projects.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    },
+    "runSummary": {
+      "type": "string",
+      "title": "Run Summary",
+      "description": "JSON summary of per-source fetch counts, emitted records, and errors.",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/RUN_SUMMARY"
+    }
+  }
+}

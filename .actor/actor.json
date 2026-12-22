@@ -1,0 +1,18 @@
+{
+  "actorSpecification": 1,
+  "name": "eu-grants-horizon-funding-monitor",
+  "title": "EU Grants & Horizon Europe Funding Monitor",
+  "description": "Structured European Union non-dilutive grant calls and funded R&D project intelligence from official European Commission APIs: SEDIA Funding & Tenders Portal (open & forthcoming calls) and CORDIS Horizon Europe projects.",
+  "version": "0.1",
+  "meta": {
+    "templateId": "ts-start",
+    "generatedBy": "Grok Bot"
+  },
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json",
+    "keyValueStore": "./key_value_store_schema.json"
+  },
+  "dockerfile": "../Dockerfile"
+}

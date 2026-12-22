@@ -1,0 +1,62 @@
+{
+  "title": "EU Grants & Horizon Europe Funding Monitor Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "sources": {
+      "title": "Official EU Funding Sources",
+      "type": "array",
+      "description": "Official European Commission funding APIs to query. Leave empty to query both sources.",
+      "editor": "select",
+      "items": {
+        "type": "string",
+        "enum": [
+          "eu-sedia-open-calls",
+          "eu-cordis-horizon-projects"
+        ],
+        "enumTitles": [
+          "EC SEDIA Funding & Tenders — Open & Forthcoming Grant Calls",
+          "EU CORDIS — Funded Horizon Europe R&D Projects"
+        ]
+      },
+      "prefill": [
+        "eu-sedia-open-calls",
+        "eu-cordis-horizon-projects"
+      ],
+      "default": [
+        "eu-sedia-open-calls",
+        "eu-cordis-horizon-projects"
+      ]
+    },
+    "maxItems": {
+      "title": "Maximum Total Records",
+      "type": "integer",
+      "description": "Maximum total EU grant calls and funded project records to output.",
+      "default": 60,
+      "minimum": 1,
+      "maximum": 1000
+    },
+    "maxItemsPerSource": {
+      "title": "Maximum Records per Source",
+      "type": "integer",
+      "description": "Maximum records to emit per source.",
+      "default": 30,
+      "minimum": 1,
+      "maximum": 200
+    },
+    "keywords": {
+      "title": "Keyword Filter (Optional)",
+      "type": "array",
+      "description": "Case-insensitive keywords matched against title, acronym, call identifier, programme, keywords, and summary (OR logic).",
+      "editor": "stringList",
+      "default": []
+    },
+    "sinceDate": {
+      "title": "Start / Update Date Since (Optional)",
+      "type": "string",
+      "description": "Only include records with startDate or publishedAt on or after this ISO date (YYYY-MM-DD).",
+      "editor": "textfield",
+      "default": ""
+    }
+  }
+}
